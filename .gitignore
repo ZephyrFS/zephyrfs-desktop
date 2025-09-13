@@ -1,0 +1,107 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies
+node_modules
+dist
+dist-ssr
+*.local
+
+# Tauri build artifacts
+src-tauri/target/
+src-tauri/Cargo.lock
+src-tauri/gen/
+
+# Application bundles and installers
+*.dmg
+*.pkg
+*.msi
+*.exe
+*.deb
+*.rpm
+*.AppImage
+*.app
+bundle/
+
+# Runtime and development
+.tauri/
+WixTools/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Database files (if using local storage)
+*.db
+*.sqlite
+*.sqlite3
+storage/
+
+# Storage node data (volunteer storage)
+ZephyrFS-Storage/
+chunks/
+metadata/
+logs/
+config/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+.vim/
+.emacs.d/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Rust artifacts
+**/*.rs.bk
+Cargo.lock
+target/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+.parcel-cache/
+
+# Test coverage
+coverage/
+*.lcov
+.nyc_output/
+
+# Backup files
+*.bak
+*.backup
+*.orig
+
+# IDE files
+*.code-workspace
+.history/
+
+# Platform specific
+.platform/
